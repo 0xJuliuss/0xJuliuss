@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Julius 👋
 
-<!--
-**0xJuliuss/0xJuliuss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cybersecurity Engineer from Iraq 🇮🇶
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Cybersecurity & Network Engineering Student
+- 🔐 Currently learning Ethical Hacking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Linux
+- Git & GitHub
+- Networking
+- Python
+- Bash
+
+## Recent Work
+*Coming soon...*
+
+## Connect
+- [Instagram](https://www.instagram.com/d6dbb/)
+- [TryHackMe](https://tryhackme.com/p/0xJulius)
+- [Hack The Box](https://profile.hackthebox.com/)
